@@ -7,7 +7,7 @@ This project examines whether the gender of the people in a moral-judgment scena
 Four survey CSV files were merged with `pd.concat`. Cleaning steps:
 
 - fixed a "Famale" → "Female" typo in the gender column (115 female respondents total after the fix)
-- normalized question text — embedded newlines and inconsistent quote characters made identical questions look different across files
+- normalized question text - embedded newlines and inconsistent quote characters made identical questions look different across files
 - fixed ages stored as `int` in some files and `str` in others
 
 ## Method
@@ -29,7 +29,7 @@ In the significant scenarios, the response distribution swung by roughly 15% dep
 
 ## Conclusion
 
-Gender influences perception in some scenarios — a meaningful minority of the pairs showed a real, measurable swing — but it is not the primary factor: in most scenarios, judgments were statistically indistinguishable regardless of the genders involved.
+Gender influences perception in some scenarios - a meaningful minority of the pairs showed a real, measurable swing - but it is not the primary factor: in most scenarios, judgments were statistically indistinguishable regardless of the genders involved.
 
 ## Tools
 

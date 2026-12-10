@@ -40,4 +40,4 @@ The survey data is private, so the numbers above are **not reproducible from thi
 | `tests/` | Offline unit tests |
 | `notebooks/` | The original exploratory notebooks (survey analysis and gender swap), outputs cleared |
 
-MIT — see [`LICENSE`](LICENSE).
+MIT - see [`LICENSE`](LICENSE).
