@@ -28,7 +28,7 @@ python -m pytest -q tests        # 11 offline tests on synthetic surveys
 python -m survey_stats           # all analyses on data/*.csv (private, not included)
 ```
 
-The survey data is private, so the numbers above are **not reproducible from this repo**. The tests instead check each function against synthetic surveys with a known answer: a planted 40-point gender gap is found and "Somewhat" answers are ignored, a dependent question is flagged while an independent one is not, correction never makes a result more significant, and cleaning does not mutate its input. Without `data/` the CLI exits with a message rather than a traceback. It expects `survey_2023_a.csv`, `survey_2023_b.csv`, `survey_2024.csv` and `survey_2025.csv`.
+The survey data is private, so the numbers above are **not reproducible from this repo**. The tests instead check each function against synthetic surveys with a known answer: a planted 40-point gender gap is found and "Somewhat" answers are ignored, a dependent question is flagged while an independent one is not, correction never makes a result more significant, and cleaning does not mutate its input. Without `data/` the CLI exits with a message rather than a traceback. It expects `survey_2023_a.csv`, `survey_2023_b.csv`, `survey_2024.csv` and `survey_2025.csv`; use `--data-dir` to read them from another folder. From Python, `load_waves(data_dir)` reads and cleans the four files, keyed by file stem.
 
 ## Contents
 
